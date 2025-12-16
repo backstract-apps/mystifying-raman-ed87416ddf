@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mystifying-raman-ed87416ddf-srv
+spec:
+  selector:
+    app: mystifying-raman-ed87416ddf
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
